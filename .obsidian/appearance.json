@@ -1,4 +1,5 @@
 {
   "baseFontSizeAction": true,
-  "interfaceFontFamily": "Jomolhari"
+  "interfaceFontFamily": "Jomolhari",
+  "showRibbon": true
 }
